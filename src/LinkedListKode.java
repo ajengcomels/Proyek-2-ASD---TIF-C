@@ -1,12 +1,3 @@
-/**
- * Class LinkedListKode
- * Linked List sederhana untuk menyimpan kumpulan kode MK.
- * Dipakai untuk:
- *  - daftar MK yang sudah lulus mahasiswa (Zabrina)
- *  - daftar syarat sebuah MK (Ulfa)
- *  - daftar alasan "belum lulus ..." (Ulfa)
- * Dibuat oleh: Ajeng
- */
 public class LinkedListKode {
     private NodeKode head;
     private NodeKode tail;
