@@ -1,8 +1,5 @@
-/**
- * Class MataKuliah
- * Menyimpan data satu mata kuliah (sesuai kolom di matakuliah.csv).
- * Dibuat oleh: Ajeng
- */
+
+
 public class MataKuliah {
     private String kode;        // contoh: ASD
     private String nama;        // contoh: Algoritma dan Struktur Data
