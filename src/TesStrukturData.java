@@ -3,9 +3,10 @@ import java.io.FileReader;
 import java.io.IOException;
 
 /**
- * File uji untuk struktur data buatan Ajeng. BUKAN program utama kelompok.
+ * File uji untuk struktur data, BUKAN program utama kelompok.
  * Cara jalan: java TesStrukturData matakuliah.csv prasyarat.csv
  */
+
 public class TesStrukturData {
     public static void main(String[] args) {
         String fileMK = "matakuliah.csv";
