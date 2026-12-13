@@ -17,7 +17,6 @@ public class LinkedListPrasyarat {
         return head;
     }
 
-    // Menambahkan satu pasangan (syarat -> matakuliah) di akhir list
     public void tambahPrasyarat(String syarat, String matakuliah) {
         NodePrasyarat baru = new NodePrasyarat(syarat, matakuliah);
         if (head == null) {
@@ -30,9 +29,6 @@ public class LinkedListPrasyarat {
         size++;
     }
 
-    // Mengambil semua syarat LANGSUNG dari sebuah MK.
-    // Contoh: getSyaratLangsung("PAW") -> berisi "IMK"
-    // Jika MK tidak punya syarat, hasilnya list kosong (bukan null).
     public LinkedListKode getSyaratLangsung(String kodeMK) {
         LinkedListKode hasil = new LinkedListKode();
         NodePrasyarat bantu = head;
@@ -45,7 +41,6 @@ public class LinkedListPrasyarat {
         return hasil;
     }
 
-    // Memeriksa apakah sebuah MK punya syarat atau tidak
     public boolean punyaSyarat(String kodeMK) {
         NodePrasyarat bantu = head;
         while (bantu != null) {
