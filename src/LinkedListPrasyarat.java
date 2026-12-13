@@ -1,11 +1,3 @@
-/**
- * Class LinkedListPrasyarat
- * Linked List untuk menyimpan seluruh isi prasyarat.csv.
- * Ulfa memakai class ini di PengolahPrasyarat:
- *   - parseDataPrasyarat() memanggil tambahPrasyarat(syarat, matakuliah)
- *   - cekPrasyarat() dan getAlasanBelumBisaDiambil() memakai getSyaratLangsung(...)
- * Dibuat oleh: Ajeng
- */
 public class LinkedListPrasyarat {
     private NodePrasyarat head;
     private NodePrasyarat tail;
