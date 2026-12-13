@@ -17,13 +17,10 @@ public class LinkedListKode {
         return size;
     }
 
-    // Untuk menelusuri list dari luar class
     public NodeKode getHead() {
         return head;
     }
 
-    // Menambahkan kode di akhir list.
-    // Return false jika kode sudah ada (tidak dobel).
     public boolean tambahKode(String kode) {
         if (adaKode(kode)) {
             return false;
@@ -40,7 +37,6 @@ public class LinkedListKode {
         return true;
     }
 
-    // Memeriksa apakah kode ada di dalam list
     public boolean adaKode(String kode) {
         NodeKode bantu = head;
         while (bantu != null) {
@@ -52,7 +48,6 @@ public class LinkedListKode {
         return false;
     }
 
-    // Menghapus kode dari list. Return true jika berhasil.
     public boolean hapusKode(String kode) {
         if (head == null) {
             return false;
@@ -80,8 +75,6 @@ public class LinkedListKode {
         return false;
     }
 
-    // Hasil berupa teks dipisah koma, contoh: "SO, IMK"
-    // Berguna untuk menampilkan alasan "belum lulus SO, IMK"
     public String toString() {
         String hasil = "";
         NodeKode bantu = head;
