@@ -1,9 +1,3 @@
-/**
- * Class LinkedListMK
- * Struktur data Single Linked List untuk menyimpan data mata kuliah.
- * Dibuat sendiri tanpa memakai struktur data bawaan Java (ArrayList, LinkedList, dll).
- * Dibuat oleh: Ajeng
- */
 public class LinkedListMK {
     private NodeMK head; // node pertama
     private NodeMK tail; // node terakhir (supaya tambah di belakang cepat, O(1))
