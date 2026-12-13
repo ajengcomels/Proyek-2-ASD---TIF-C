@@ -1,14 +1,4 @@
-/**
- * Main - kerangka program utama untuk menggabungkan bagian semua anggota.
- * Dibuat oleh: Ajeng (integrasi)
- *
- * Cara jalan:
- * java Main matakuliah.csv prasyarat.csv mhs_01.txt
- *
- * File ini baru KERANGKA. Bagian bertanda TODO diisi setelah class
- * Refi, Ulfa, dan Zabrina selesai. Nama class/method mengikuti pembagian
- * kelompok.
- */
+
 public class Main {
 
     public static void main(String[] args) {
